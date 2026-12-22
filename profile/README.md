@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/fox.webp" alt="RimeTail fox" width="180">
+  <img src="fox.png" alt="RimeTail fox" width="180">
 </p>
 
 <h1 align="center">RimeTail</h1>
