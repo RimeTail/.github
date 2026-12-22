@@ -45,9 +45,3 @@ Java and Bedrock. Paper, Purpur, Folia, Fabric, Forge, NeoForge, Velocity, Bunge
 Starter, Standard, Pro, Elite and a Custom plan where you choose the resources. Current specs and prices are on [rimetail.com](https://rimetail.com).
 
 > The site is still being built. Plans, prices and content can change before launch.
-
-## Repositories
-
-| Repository | Contents |
-| --- | --- |
-| [Web](https://github.com/RimeTail/Web) | The rimetail.com website, built with Astro |
